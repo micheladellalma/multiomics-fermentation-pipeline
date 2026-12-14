@@ -1,8 +1,16 @@
 # multiomics-fermentation-pipeline
-MuliOmicsFermentation is a workflow for identifying the dynamics of microorganisms, pathways and metabolites throughout the fermentation process in a Picolit variety.
-The final output is a multi-layered network, where each layer corresponds to a different time point during fermentation.
 
-This workflow leverages multiple programming languages, including R, Python, and Bash.
+## Overview
+
+How do microbial communities and their functional potential change during spontaneous fermentation, and how are these changes associated with metabolite profiles?
+
+This repository contains a bioinformatics workflow developed during my MSc thesis to investigate microbial community dynamics during the spontaneous fermentation of picolit grapes.
+
+The pipeline integrates shotgun metagenomics and untargeted metabolomics to characterize microbial succession, functional potential and associations between microbial taxa, metabolic pathways and metabolites across fermentation stages.
+
+The workflow was developed using R, Python and Bash and
+contributed to a first-author publication in
+[Frontiers in Microbiology (2026)](https://doi.org/10.3389/fmicb.2026.1857803).
 
 Below is an image illustrating the initial inputs and the final table used to construct the network:
 
