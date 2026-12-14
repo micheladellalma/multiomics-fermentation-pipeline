@@ -73,3 +73,16 @@ Detailed instructions for directory organization and input parameters are provid
 - integration of taxonomic, functional, and metabolic layers
 - diversity, ordination, and differential abundance analyses
 - microbial-metabolite-pathway network reconstruction
+
+## Citation
+
+This workflow was developed as part of the research
+published in Frontiers in Microbiology.
+
+If you use this workflow or build upon this research,
+please cite the associated publication.
+
+Dell'Alma et al. (2026).
+Frontiers in Microbiology, 17, 1857803.
+
+DOI: https://doi.org/10.3389/fmicb.2026.1857803
